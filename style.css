@@ -1,0 +1,16 @@
+body{
+
+    background-color: rgb(200, 145, 74);
+    list-style-type: none;
+}
+
+button
+{
+     background-color: antiquewhite;
+     text-align: center;
+    }
+div{
+    margin-right: 50px;
+    list-style-type: none;
+    
+}

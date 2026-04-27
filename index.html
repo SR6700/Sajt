@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+ 
+<script src="app.js"></script>
+
+<body>
+    
+
+    <h1>Event listener</h1>
+
+    <button id="btn-toggle">klikni</button>
+    <div id="panel" class="sakriven">sadrzaj panela
+
+        
+    </div>
+   
+    
+
+    <div>
+        <ul class="lista">
+            <li class="stavka">prva</li>
+            <li class="stavka">druga</li> 
+            <li class="stavka">treca</li>
+            <li class=" sakriven"></li>
+            </ul>
+    </div>
+<script>
+    const novaStavka = document.createElement('li');
+    novaStavka.textContent = 'cetvrta';
+
+    const lista = document.querySelector('.lista');
+    lista.append(novaStavka);
+    novaStavka.classList.add('stavka');
+        </script>
+
+
+</body>
+</html>
